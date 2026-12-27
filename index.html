@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Meus Parques</title>
+<meta name="description" content="Planeje e acompanhe as atrações dos parques de Orlando.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#101B57">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Meus Parques">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="icon" type="image/png" href="icones/icone-192.png">
+<link rel="preload" href="fontes/titulo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="ceu"><div id="estrelas" aria-hidden="true"></div>
+<svg class="horizonte" viewBox="0 0 390 96" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<g class="longe"><path d="M0 96V74q24-9 44-3l6-20 6 20q20-4 34 3l5-36 5-12 5 12 5 36q26-8 52 0 34 8 70-2l4-26 4-9 4 9 4 24q34-6 60 2l6-22 6 22q16-3 40 4v20z"/></g>
+<g class="trilho"><path d="M-6 84C30 84 44 30 76 30s34 50 62 50c20 0 26-10 26-26a19 19 0 1 0-38 0c0 18 18 28 42 28 40 0 44-46 78-46s38 44 66 44 34-22 52-22 22 12 40 12"/></g>
+<g class="pilares"><path d="M30 66v30M50 42v54M76 30v66M102 48v48M206 72v24M224 48v48M246 36v60M268 48v48M290 70v26M340 68v28M364 58v38"/></g>
+<path class="chao" d="M0 90q100-8 200-3t190-2v11H0z"/>
+</svg></header>
+<main id="tela" tabindex="-1"></main>
+<nav id="abas" aria-label="Seções">
+<button data-aba="lista"><svg viewBox="0 0 24 24"><path d="M2 18C6 18 6 6 10 6s3 9 6.5 9S20 9 22 9M6 13v6M10 6v13M16.5 15v4"/></svg><span>Atrações</span></button>
+<button data-aba="plano"><svg viewBox="0 0 24 24"><path d="m12 3 2.7 5.7 6.3.8-4.6 4.3 1.2 6.200L12 17l-5.6 3 1.2-6.200L3 9.500l6.3-.8z"/></svg><span>Meu plano</span></button>
+<button data-aba="progresso"><svg viewBox="0 0 24 24"><path d="M12 9V3M12 21v-6M9 12H3M21 12h-6M9.9 9.9 5.6 5.600M18.4 18.400l-4.3-4.300M9.9 14.100l-4.3 4.300M18.4 5.600l-4.3 4.3"/></svg><span>Progresso</span></button>
+</nav>
+<dialog id="detalhe" aria-labelledby="d-nome"></dialog>
+<div id="aviso" role="status" aria-live="polite"></div>
+<input type="file" id="arquivo" accept="application/json,.json" hidden>
+<noscript>Este app precisa de JavaScript para funcionar.</noscript>
+<script src="atracoes.js"></script><script src="app.js"></script>
+</body></html>
